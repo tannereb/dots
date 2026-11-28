@@ -24,9 +24,9 @@
 -- See https://wiki.hypr.land/configuring/core/monitors/
 hl.monitor({
     output   = "",
-    mode     = "2560x1440@170.07",
+    mode     = "1920x1080@60",
     position = "auto",
-    scale    = "auto",
+    scale    = "1.25",
 })
 
 
@@ -357,7 +357,11 @@ hl.bind(mainMod .. " + SHIFT + mouse_up",
 hl.bind(mainMod .. " + SHIFT + mouse_down",
     hl.dsp.exec_cmd("hyprctl hyprsunset temperature -500"))
 
+hl.bind(mainMod .. " + SHIFT + UP",
+    hl.dsp.exec_cmd("hyprctl hyprsunset temperature +500"))
 
+hl.bind(mainMod .. " + SHIFT + DOWN",
+    hl.dsp.exec_cmd("hyprctl hyprsunset temperature -500"))
 
 
 
